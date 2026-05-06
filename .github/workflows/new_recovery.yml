@@ -1,5 +1,5 @@
 name: new_recovery
-orange
+
 on:
   workflow_dispatch:
     inputs:
